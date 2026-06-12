@@ -1,0 +1,48 @@
+/* we will know flex */
+.container {
+    border: 2px solid salmon;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    height: 250px;
+}
+.box {
+    border: 2px dashed tomato;
+    width: 50px;
+    height: 50px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+.login-container {
+    display: flex;
+    justify-content: center;
+    border: 2px solid blue;
+    height: 50vh;
+    align-items: center;
+}
+.login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 50%;
+    border: 2px solid red;
+}
+.login-form input {
+    /* display: block;  */
+    /* block kore dile aktar niche r akta bose jabe */
+    margin-top: 20px;
+}
+.Grid-container{
+    display: grid;
+    /* grid-template-columns: repeat(4,1fr); */
+    grid-template-columns: 200px 200px 200px 200px;
+    /* justify-content: space-between; */
+    justify-content: space-around;
+}
+.Grid-container .item{
+    border: 1px solid aquamarine;
+}

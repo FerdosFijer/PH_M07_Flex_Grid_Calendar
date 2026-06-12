@@ -1,0 +1,21 @@
+.calendar{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows:30px repeat(6, 50px);
+    /* gap:20px; */
+    row-gap: 20px;
+    column-gap: 10px;
+    
+}
+.date , .day{
+    background-color: skyblue;
+    border-radius: 7px;
+    /* height: 50px; */
+    display: flex;
+    justify-content: center;   /* horizontally align center */
+    align-items: center;    /* vartically align center */
+    font-size: 1.2em;
+}
+.day{
+    background-color: lightgray;
+}
